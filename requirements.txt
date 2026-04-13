@@ -1,0 +1,8 @@
+mediapipe
+tensorflow
+opencv-python
+numpy
+jupyter
+matplotlib
+numpy
+pandas
